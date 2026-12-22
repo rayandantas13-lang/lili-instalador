@@ -6,15 +6,24 @@ A LILI grava e transcreve reuniões no seu computador. Ela funciona sem intelig�
 
 **[Baixar a LILI para Windows](https://github.com/rayandantas13-lang/lili-instalador/releases/latest)**
 
+![Tela inicial da LILI, com o campo para colar o link da reunião](tela-inicio.png)
+
 ## O que ela faz
 
 - Entra na reunião pelo link (Google Meet, Microsoft Teams ou Zoom) e grava o som e o vídeo.
 - Transcreve as falas em português, inglês ou espanhol e tenta mostrar o nome de quem falou.
 - Também grava o som do computador e o seu microfone, sem link.
+- Durante a reunião ela só grava, para não pesar no computador. A transcrição começa sozinha quando a reunião termina. Quem preferir pode ligar a transcrição ao vivo nas Configurações.
 - Para sozinha quando todos saem da reunião.
 - Se você quiser, usa a sua própria chave de IA para fazer resumos e relatórios.
 
 As gravações, as transcrições e os vídeos ficam só no seu computador.
+
+![Uma reunião gravada, com o vídeo e a transcrição com o nome de quem falou](tela-transcricao.png)
+
+![Conversa com a IA sobre a reunião, com a lista de tarefas de cada pessoa](tela-conversa.png)
+
+As reuniões e os nomes destas imagens são inventados.
 
 ## Como instalar
 
